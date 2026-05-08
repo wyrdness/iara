@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/iara",
     "maintainers": [
       {
@@ -16,111 +16,296 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "iara",
-    "name": "",
-    "aliases": [],
+    "name": "Iara",
+    "aliases": [
+      { "name": "Uiara", "language": "Portuguese", "region": "Brazil" },
+      { "name": "Yara", "language": "Portuguese", "region": "Brazil" },
+      { "name": "Hiara", "language": "Portuguese", "region": "Brazil" },
+      { "name": "Mãe d'água", "language": "Portuguese", "region": "Brazil", "meaning": "Mother of the Waters" },
+      { "name": "iiyara", "language": "Nheengatu", "meaning": "lord/lady of the water (ií 'water' + yara 'lord/lady')" }
+    ],
     "category": "MYTHOLOGICAL_CREATURE",
-    "subcategory": "Unknown",
+    "subcategory": "Freshwater siren / water spirit",
     "tags": [
+      "water-spirit",
+      "siren",
+      "mermaid",
+      "amazon",
+      "brazil",
+      "tupi",
       "folklore",
-      "mythology"
+      "south-america"
     ],
     "status": "documented",
     "description": {
-      "summary": "No description available.",
-      "full": ""
+      "summary": "The Iara is a beautiful freshwater siren of Brazilian folklore, especially associated with the Amazon basin, who lures men into rivers to drown them or condemn them to lasting madness.",
+      "full": "The Iara — also Uiara, Yara, or Mãe d'água ('Mother of the Waters') — is a freshwater siren-figure of Brazilian folklore most strongly associated with the Amazon basin and the river systems of northern and central Brazil. Her name derives from the Nheengatu iiyara, from ií ('water') and yara ('lord, lady'). In modern accounts she is typically described as a beautiful young woman, often with dark hair and skin in the indigenous-grounded telling and with green or golden hair in the 19th-century Romantic literary recasting. She lures men to her with a sweet voice and takes them down to her underwater home where they are drowned; survivors are said to suffer melancholy or a rabies-like madness, sometimes with bite marks on the neck. Folklorist Luís da Câmara Cascudo argued that the modern Iara is a 19th-century syncretic figure combining indigenous water-monster traditions (notably the Ipupiara water-devil and the Cobra-Grande), Portuguese moura encantada (enchanted Moor) folklore, and European mermaid imagery; the blonde, blue-eyed image is not attested before the mid-19th century and is associated with the Romantic poets Antônio Gonçalves Dias and José de Alencar."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Nheengatu iiyara, from ií ('water') + yara ('lord, lady'). The form trisyllabic u-[y]ára or u-[i]ára gave the variants Uiara and Iara in Portuguese.",
+      "meaning": "Lord or lady of the water; mother of the waters (Mãe d'água).",
+      "first_use": "Modern folklorists (notably Câmara Cascudo) date the Iara legend as a recognizable figure to the 19th century; it is not attested in Brazilian colonial-period (16th c.) texts."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "MYTHOLOGICAL_CREATURE",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Water spirit",
+      "subtype": "Freshwater siren / mermaid",
+      "variant": "Brazilian / Amazonian"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "ipupiara", "name": "Ipupiara", "relationship": "related", "description": "Indigenous Tupi water-monster (a 'freshwater devil') from which Câmara Cascudo argued the Iara figure partly descends" },
+      { "id": "cobra-grande", "name": "Cobra-Grande", "relationship": "related", "description": "Amazonian giant water-serpent, another precursor in Câmara Cascudo's reading" },
+      { "id": "boto", "name": "Boto encantado", "relationship": "related", "description": "Pink river dolphin shapeshifter of Amazonian folklore, sharing the seductive water-spirit role" },
+      { "id": "moura-encantada", "name": "Moura encantada", "relationship": "related", "description": "Portuguese 'enchanted Moorish maiden', identified by Câmara Cascudo as a European antecedent of the Iara figure" },
+      { "id": "siren", "name": "Siren / mermaid", "relationship": "similar", "description": "European seductive water-female tradition that influenced the literary Iara from the 19th century onward" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Beautiful young woman", "description": "Most commonly described as a young, beautiful woman of striking appearance", "frequency": "always" },
+        { "feature": "Dark hair, dark eyes, dark skin (indigenous-grounded telling)", "description": "Per João Barbosa Rodrigues (1881), the original telling described the freshwater Iara with black hair, dark eyes, and dark skin (tez morena)", "frequency": "common" },
+        { "feature": "Blonde or green hair (Romantic literary tradition)", "description": "From the mid-19th century onward — notably in Gonçalves Dias's poem 'A mãe d'água' (1851) — Iara is given golden, blonde, or vegetation-green hair and blue or green eyes", "frequency": "common" },
+        { "feature": "Mermaid tail", "description": "In some 20th-century accounts the lower body is fish- or dolphin-tailed; the 'pink skin' connection has been linked to the Amazon pink river dolphin (boto)", "frequency": "occasional" },
+        { "feature": "Sweet, irresistible voice", "description": "Lures men with a song or sweet voice in the manner of a classical siren", "frequency": "always" }
+      ],
+      "morphology": "Anthropomorphic in the 19th-century literary tradition; in some 20th-century retellings part-mermaid, with the lower body of a fish or river dolphin."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Vocal seduction", "description": "Lures men with her voice or song", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Drowning men in her underwater home", "description": "Takes seduced men to her home at the bottom of the river, where they drown", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Inducing madness", "description": "Survivors of an Iara encounter — or men who simply pass through her territory — are said to develop melancholy and a rabies-like nervous excitement, sometimes leaving bite marks on the neck", "frequency": "common", "evidence_level": "folklore" },
+      { "ability": "Immortality", "description": "The Iara is immortal but her mortal lovers age and die, condemning her to eternal solitude", "frequency": "always", "evidence_level": "folklore" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "aggressive",
+      "social_structure": "solitary",
+      "habitat_preference": ["Amazon River and tributaries", "freshwater rivers and lakes of northern and central Brazil", "igarapés (forest creeks)", "river beaches"],
+      "diet": "Lures men, not as food but as victims of drowning and obsessive love",
+      "patterns": [
+        "Most active at dusk and night near rivers and creeks",
+        "Targets men who venture alone near water",
+        "Encountered at specific named sites such as the Tarumã waterfall near Manaus and the Olho D'Água beach in São Luís, Maranhão"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "The Iara figure is distributed across the freshwater systems of Brazil, particularly the Amazon basin and the rivers of the north and central regions. It is largely a Brazilian phenomenon with diffusion through Lusophone South America.",
+      "continents": ["South America"],
+      "countries": ["Brazil"],
+      "regions": [
+        "Amazon basin",
+        "Amazonas",
+        "Pará",
+        "Maranhão",
+        "Northern Brazil",
+        "Central Brazil"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Tarumã waterfall, near Manaus",
+        "location": {
+          "description": "Tarumã waterfall on the outskirts of Manaus, capital of Amazonas state",
+          "country": "Brazil",
+          "region": "Amazonas"
+        },
+        "peak_period": "19th century onward",
+        "notes": "Cited in Francisco Bernardino de Souza's 1873 Manaus 'Yara' account as a site associated with the legend."
+      },
+      {
+        "name": "Olho D'Água beach",
+        "location": {
+          "description": "Olho D'Água beach, São Luís, Maranhão",
+          "country": "Brazil",
+          "region": "Maranhão"
+        },
+        "peak_period": "Traditional",
+        "notes": "Local legend ties the place name to an Iara story about a heartbroken indigenous woman whose tears formed two springs ('olhos d'água')."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
-      }
+        "date": "1851",
+        "circa": false,
+        "source": "Antônio Gonçalves Dias, 'A mãe d'água' (1851); earlier indigenous Ipupiara antecedents are pre-contact"
+      },
+      "peak_activity_periods": [
+        { "period": "1851–1900", "description": "Romantic-era literary establishment of the modern Iara figure (Gonçalves Dias, Bernardino de Souza, José de Alencar, Santana Néri)" },
+        { "period": "1917–1954", "description": "Modernist and folkloric consolidation (Afonso Arinos, Mário de Andrade, Cassiano Ricardo, Câmara Cascudo)" }
+      ],
+      "seasonal_patterns": "Sightings cluster in moonlit nights and during the high-water Amazon season, when rivers and igarapés extend deep into forest."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Câmara Cascudo argued that the modern Iara is a 19th-century synthesis combining (a) the indigenous Tupi water-monster Ipupiara, (b) the Cobra-Grande water-serpent of Amazonian tradition, (c) the Portuguese moura encantada ('enchanted Moor'), and (d) the European mermaid/siren image popularized through Romantic literature.",
+      "earliest_accounts": "Indigenous antecedents (Ipupiara, Cobra-Grande) are pre-contact. The recognizably modern Iara is first attested in Antônio Gonçalves Dias's poem 'A mãe d'água' (1851), with substantial folkloric documentation by João Barbosa Rodrigues (1881) and Frederico José de Santana Néri (1889).",
+      "folklore_connections": "Strong parallels with European mermaid and siren traditions, with the Yoruba-Brazilian orisha Iemanjá (with whom Iara has been syncretized in Afro-Brazilian religion), and with other Latin American forest- and water-spirit figures (La Patasola, La Tunda)."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1851-01-01", "event": "Antônio Gonçalves Dias publishes the poem 'A mãe d'água'", "significance": "Inaugurates the Romantic literary Iara figure with golden hair", "source": "Gonçalves Dias, 'A mãe d'água' (1851)" },
+      { "date": "1873-01-01", "event": "Francisco Bernardino de Souza publishes 'A Yara'", "significance": "Documents an oral Manaus version with blonde, green-eyed description", "source": "Bernardino de Souza, 'A Yara' (1873)" },
+      { "date": "1875-01-01", "event": "José de Alencar publishes O tronco do Ipé", "significance": "Literary fiction featuring an Iara-like water-female with hair the color of her vegetation surroundings", "source": "Alencar, O tronco do Ipé (1875)" },
+      { "date": "1881-01-01", "event": "João Barbosa Rodrigues publishes 'Lendas, crenças e superstições' in Revista Brazileira", "significance": "Early scholarly documentation insisting on the original indigenous (dark-haired, dark-skinned) Iara", "source": "Barbosa Rodrigues, Revista Brazileira (1881)" },
+      { "date": "1889-01-01", "event": "Frederico José de Santana Néri publishes Folk-Lore brésilien", "significance": "Documents a Pará version of the legend including the death of one Januario Marinho", "source": "Santana Néri, Folk-Lore brésilien (1889)" },
+      { "date": "1904-01-01", "event": "Andrew Lang adapts the legend in The Brown Fairy Book", "significance": "Earliest major English-language adaptation of the Iara story", "source": "Lang, The Brown Fairy Book (1904)" },
+      { "date": "1917-01-01", "event": "Afonso Arinos publishes Lendas e tradições brasileiras", "significance": "Hybrid description of the Iara: hair the color of pau d'arco flowers, pink skin like the spoonbill", "source": "Arinos, Lendas e tradições brasileiras (1917)" },
+      { "date": "1954-01-01", "event": "Luís da Câmara Cascudo publishes the Dicionário do folclore brasileiro", "significance": "Consolidates scholarly treatment of the Iara as a 19th-century syncretic figure", "source": "Câmara Cascudo, Dicionário do folclore brasileiro (1954)" }
+    ],
+    "modern_era": "The Iara remains a centerpiece of Brazilian folklore, taught in schools as part of the national folkloric canon and frequently invoked in literature, music, television, and popular culture. The Brazilian Modernist movement of the 1920s (Mário de Andrade's Clã do Jabuti, 1927; Cassiano Ricardo's Martim Cererê, 1928) re-grounded her in indigenous imagery. She has appeared in Macunaíma (film, 1969), the Netflix series Invisible City (2021), and the 'Jibaro' episode of Love, Death & Robots (2022)."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "1851", "latest": "2026" }
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "iara-sighting-1889-januario-marinho",
+        "name": "The death of Januario Marinho (Pará)",
+        "date": { "value": "1870-01-01", "precision": "approximate" },
+        "location": {
+          "description": "An igarapé (forest creek) in Pará, Brazil",
+          "country": "Brazil",
+          "region": "Pará"
+        },
+        "witnesses": { "count": 1, "types": ["Family of the deceased; reported through fiancée 'Mundica'"], "credibility_factors": ["Documented by folklorist Santana Néri in 1889"] },
+        "description": "Folklorist Frederico José de Santana Néri's Folk-Lore brésilien (1889) reports the death of a Portuguese-born man named Januario Marinho, said to have habitually visited an igarapé reputed to be haunted by the Yara (Iara). His fiancée Mundica recounted that he described the spirit as gold-tawny haired and emerald-green eyed; his body was eventually found in the water. The case is presented in the source as a regional folkloric legend rather than as a forensically verified incident.",
+        "credibility": { "rating": "low", "factors": ["Recorded second-hand decades after the events", "Framed by Santana Néri as folkloric narrative"], "notes": "Reported as a 'real death' by Santana Néri (1889) but with no independent corroboration." },
+        "sources": ["Santana Néri (1889), Folk-Lore brésilien"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "iara-evidence-cascudo-1954",
+        "type": "scholarly reference",
+        "name": "Dicionário do folclore brasileiro",
+        "date": "1954",
+        "description": "Luís da Câmara Cascudo's comprehensive Brazilian folklore dictionary, with detailed entries on Iara, Mãe d'água, Ipupiara, and Cobra-Grande.",
+        "status": "verified",
+        "analysis": "The standard reference work for Brazilian folklore and the principal scholarly source for the modern Iara figure.",
+        "source": "Câmara Cascudo (1954)"
+      }
+    ]
   },
+
   "theories": {
     "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "scientific": [
+      {
+        "name": "19th-century syncretic origin (Câmara Cascudo)",
+        "description": "The modern Iara is a Romantic-era synthesis combining the indigenous Tupi water-monster Ipupiara, the Amazonian Cobra-Grande, the Portuguese moura encantada, and the European mermaid image. Câmara Cascudo emphasizes that the blonde, blue-eyed image is not attested before the mid-19th century.",
+        "proponents": ["Luís da Câmara Cascudo", "João Barbosa Rodrigues"],
+        "evidence_cited": ["Absence of Iara from colonial-period (16th c.) Brazilian texts", "Documented Romantic-period emergence (Gonçalves Dias 1851 onward)", "Continuity with Ipupiara and moura encantada motifs"]
+      },
+      {
+        "name": "Pink-river-dolphin (boto) connection",
+        "description": "The 'pink-skinned' Iara variant has been linked to the Amazon pink river dolphin (Inia geoffrensis), itself a major shapeshifter in Amazonian folklore (the boto encantado).",
+        "proponents": ["Brazilian folklorists; modern Amazonian ethnography"],
+        "evidence_cited": ["Shared role of seductive water-being", "Cetacean physical resemblance to the mermaid form", "Geographic overlap of belief"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Drowning and folklore",
+        "description": "Skeptical readings explain Iara legends as a culturally-coded narrative for the real dangers of strong river currents, undertows, and crocodilian and dolphin behavior in the Amazon basin, with rabies-like 'madness' attributable to genuine zoonotic disease.",
+        "proponents": ["Folklorists", "Public-health researchers"],
+        "evidence_cited": ["Statistical danger of Amazon waters to lone males", "Real prevalence of rabies in riparian communities", "Modern absence of physical evidence"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Brazilian national folkloric canon (alongside Saci-Pererê, Curupira, Boitatá)",
+        "Amazonian river-spirit cycle (Iara, boto encantado, Cobra-Grande)",
+        "Tupi-Nheengatu water-spirit lexicon"
+      ],
+      "stories": [
+        "Iara as warrior-maiden killed by her brothers and reborn as a mermaid (folkloric origin tale)",
+        "The death of Januario Marinho (Santana Néri 1889)",
+        "Olho D'Água beach origin legend (São Luís, Maranhão)"
+      ],
+      "beliefs": "Men should avoid lone river bathing at dusk; survivors of an Iara encounter are believed to require ritual healing for their melancholy or rabies-like affliction."
+    },
+    "indigenous": {
+      "cultures": ["Tupi-speaking peoples of the Brazilian Amazon", "Nheengatu-speaking communities", "Diverse Amazonian indigenous nations"],
+      "significance": "The Iara legend is rooted in pre-existing indigenous traditions of the Ipupiara water-monster and the Cobra-Grande, which preserve indigenous cosmologies of the river as inhabited by powerful non-human persons.",
+      "sensitivity_note": "The 'blonde, blue-eyed mermaid' image is a 19th-century European-influenced literary recasting; presenting it as the original Iara erases the indigenous traditions that underpin the figure. Câmara Cascudo and João Barbosa Rodrigues both stressed the dark-haired, dark-skinned indigenous-grounded telling.",
+      "respect_guidelines": "Cite indigenous antecedents (Ipupiara, Cobra-Grande) directly; distinguish the colonial-era indigenous tradition from the 19th-century Romantic literary figure; use Nheengatu spelling alongside Portuguese where possible."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
-      "games": [],
-      "other": []
+      "literature": [
+        "'A mãe d'água' — Antônio Gonçalves Dias (1851)",
+        "O tronco do Ipé — José de Alencar (1875)",
+        "'A Yara' — Francisco Bernardino de Souza (1873)",
+        "Folk-Lore brésilien — Frederico José de Santana Néri (1889)",
+        "The Brown Fairy Book — Andrew Lang (1904)",
+        "Lendas e tradições brasileiras — Afonso Arinos (1917)",
+        "Clã do Jabuti — Mário de Andrade (1927)",
+        "Martim Cererê — Cassiano Ricardo (1928)",
+        "Dicionário do folclore brasileiro — Luís da Câmara Cascudo (1954)"
+      ],
+      "film_tv": [
+        "Macunaíma (1969)",
+        "Invisible City / Cidade Invisível (Netflix, 2021)",
+        "Love, Death & Robots — 'Jibaro' (Netflix, 2022)"
+      ],
+      "games": [
+        "AdventureQuest Worlds (Iara as a referenced creature)"
+      ],
+      "music": [],
+      "other": [
+        "'The Iaras' — bronze sculptural group by Alfredo Ceschiatti at the Alvorada Palace, Brasília",
+        "Wonder Girl: Yara Flor (DC Comics, 2021), whose name explicitly invokes the Iara"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Luís da Câmara Cascudo", "affiliation": "Independent (Brazilian folklore)", "contribution": "Definitive scholarly treatment of the Iara as a syncretic 19th-century figure in the Dicionário do folclore brasileiro and Geografia dos mitos brasileiros", "period": "1940s–1980s" },
+      { "name": "João Barbosa Rodrigues", "affiliation": "Botanist and ethnographer (Brazil)", "contribution": "Early scholarly documentation of the indigenous-grounded Iara tradition (1881)", "period": "1870s–1900s" },
+      { "name": "Frederico José de Santana Néri", "affiliation": "Brazilian folklorist", "contribution": "Folk-Lore brésilien (1889), documenting the Pará Iara tradition", "period": "1880s" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "Active research areas include indigenous-led re-readings of Tupi water-spirit cosmology, ethnographic study of Amazonian boto and Iara traditions, and the place of the Iara in contemporary Brazilian national identity and popular media."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "cascudo-1954", "type": "book", "title": "Dicionário do folclore brasileiro", "authors": ["Luís da Câmara Cascudo"], "publication": "Instituto Nacional do Livro", "date": "1954" },
+    { "id": "barbosa-rodrigues-1881", "type": "article", "title": "Lendas, crenças e superstições", "authors": ["João Barbosa Rodrigues"], "publication": "Revista Brazileira", "date": "1881" },
+    { "id": "santana-neri-1889", "type": "book", "title": "Folk-Lore brésilien", "authors": ["Frederico José de Santana Néri"], "publication": "Perrin et Cie, Paris", "date": "1889" },
+    { "id": "goncalves-dias-1851", "type": "book", "title": "A mãe d'água (poem)", "authors": ["Antônio Gonçalves Dias"], "publication": "Brazilian Romantic poetry", "date": "1851" },
+    { "id": "arinos-1917", "type": "book", "title": "Lendas e tradições brasileiras", "authors": ["Afonso Arinos"], "publication": "Brazilian folklore", "date": "1917" },
+    { "id": "lang-1904", "type": "book", "title": "The Brown Fairy Book", "authors": ["Andrew Lang"], "publication": "Longmans, Green and Co.", "date": "1904" },
+    { "id": "wikipedia-iara", "type": "website", "title": "Iara (mythology)", "url": "https://en.wikipedia.org/wiki/Iara_(mythology)", "publication": "Wikipedia", "accessed": "2026-05-07" }
+  ]
 }
